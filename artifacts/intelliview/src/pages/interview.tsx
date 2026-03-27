@@ -145,30 +145,31 @@ export default function InterviewPage() {
                   {msg.role === 'user' ? <User className="h-4 w-4" /> : <Bot className="h-4 w-4" />}
                 </div>
                 <div className={`max-w-[85%] rounded-2xl px-4 py-3 ${msg.role === 'user' ? 'bg-primary/10 border border-primary/20 text-white' : 'bg-muted/50 border border-border text-foreground'}`}>
-                  <ReactMarkdown 
-                    className="markdown-body text-sm"
-                    components={{
-                      code({node, inline, className, children, ...props}: any) {
-                        const match = /language-(\w+)/.exec(className || '')
-                        return !inline && match ? (
-                          <SyntaxHighlighter
-                            style={vscDarkPlus as any}
-                            language={match[1]}
-                            PreTag="div"
-                            {...props}
-                          >
-                            {String(children).replace(/\n$/, '')}
-                          </SyntaxHighlighter>
-                        ) : (
-                          <code className={className} {...props}>
-                            {children}
-                          </code>
-                        )
-                      }
-                    }}
-                  >
-                    {msg.content}
-                  </ReactMarkdown>
+                  <div className="markdown-body text-sm">
+                    <ReactMarkdown
+                      components={{
+                        code({node, children, className, ...props}: any) {
+                          const match = /language-(\w+)/.exec(className || '');
+                          const isBlock = node?.position?.start?.line !== node?.position?.end?.line || match;
+                          return isBlock && match ? (
+                            <SyntaxHighlighter
+                              style={vscDarkPlus as any}
+                              language={match[1]}
+                              PreTag="div"
+                            >
+                              {String(children).replace(/\n$/, '')}
+                            </SyntaxHighlighter>
+                          ) : (
+                            <code className="bg-black/30 px-1 rounded text-xs font-mono" {...props}>
+                              {children}
+                            </code>
+                          );
+                        }
+                      }}
+                    >
+                      {msg.content}
+                    </ReactMarkdown>
+                  </div>
                 </div>
               </div>
             ))}
@@ -179,9 +180,9 @@ export default function InterviewPage() {
                   <Bot className="h-4 w-4" />
                 </div>
                 <div className="max-w-[85%] rounded-2xl px-4 py-3 bg-muted/50 border border-border text-foreground">
-                  <ReactMarkdown className="markdown-body text-sm">
-                    {streamedText || "..."}
-                  </ReactMarkdown>
+                  <div className="markdown-body text-sm">
+                    <ReactMarkdown>{streamedText || "..."}</ReactMarkdown>
+                  </div>
                 </div>
               </div>
             )}
