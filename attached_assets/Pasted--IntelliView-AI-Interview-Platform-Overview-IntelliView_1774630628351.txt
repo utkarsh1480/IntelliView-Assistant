@@ -1,0 +1,257 @@
+# 🚀 IntelliView — AI Interview Platform
+
+## 📌 Overview
+
+**IntelliView** is an AI-powered technical interview platform designed to simulate real-world software engineering interviews. It enables users to practice coding interviews, interact with an AI interviewer, and receive automated feedback on their performance.
+
+The platform combines the **MERN stack, Large Language Models (LLMs), and online code execution** to deliver a scalable and intelligent interview experience.
+
+---
+
+## 🎯 Objective
+
+* Simulate real technical interviews
+* Automate candidate evaluation
+* Provide coding environment with execution
+* Generate AI-based feedback and scoring
+* Reduce dependency on human interviewers
+
+---
+
+## 🧠 Features
+
+### 🔐 Authentication
+
+* User Signup/Login
+* JWT-based authentication
+* Role-based access (User / Admin)
+
+---
+
+### 🤖 AI Interviewer
+
+* AI-generated interview questions
+* Dynamic follow-up questions
+* Adaptive difficulty based on performance
+
+---
+
+### 💬 Chat Interface
+
+* Interactive chat with AI
+* Maintains conversation history
+
+---
+
+### 💻 Coding Environment
+
+* Monaco Editor (VS Code-like)
+* Multi-language support
+* Real-time editing
+
+---
+
+### ⚙️ Code Execution
+
+* Run code using Judge0 API
+* Displays output and errors
+
+---
+
+### 🧠 AI Evaluation
+
+* Evaluates correctness
+* Analyzes time complexity
+* Provides feedback and score
+
+---
+
+### 📊 Performance Report
+
+* Final score
+* Strengths & weaknesses
+* AI-generated feedback
+
+---
+
+## 🔥 Advanced Features (Planned)
+
+* 🎤 Voice-based AI interviewer
+* 🎥 Video interviews (WebRTC)
+* ⚡ Real-time collaborative coding (Socket.IO)
+* 📄 Resume-based question generation
+* 📈 Analytics dashboard
+
+---
+
+## 🏗️ Tech Stack
+
+### Frontend
+
+* React (Vite)
+* Tailwind CSS
+* Axios
+* Monaco Editor
+
+### Backend
+
+* Node.js
+* Express.js
+* MongoDB (Mongoose)
+* JWT Authentication
+
+### AI & Services
+
+* OpenAI / Gemini (LLM)
+* Judge0 API (Code Execution)
+* Whisper (Speech-to-Text)
+* ElevenLabs (Text-to-Speech)
+
+---
+
+## 📁 Project Structure
+
+### Backend
+
+```
+server/
+├── src/
+│   ├── config/
+│   ├── controllers/
+│   ├── models/
+│   ├── routes/
+│   ├── middleware/
+│   ├── services/
+│   └── server.js
+```
+
+### Frontend
+
+```
+client/
+├── src/
+│   ├── pages/
+│   ├── components/
+│   ├── services/
+│   ├── context/
+│   └── App.jsx
+```
+
+---
+
+## 🔄 Workflow
+
+```
+User Login
+   ↓
+Start Interview
+   ↓
+AI asks question
+   ↓
+User answers
+   ↓
+AI evaluates
+   ↓
+Coding problem
+   ↓
+User writes code
+   ↓
+Run code
+   ↓
+AI evaluates code
+   ↓
+Final report generated
+```
+
+---
+
+## 🧠 Problem Statement
+
+Traditional technical interviews are time-consuming, difficult to scale, and often inconsistent. IntelliView solves this by providing an AI-powered system that automates interviews and ensures standardized evaluation.
+
+---
+
+## 💼 Use Cases
+
+* Interview preparation for students
+* Automated candidate screening
+* Coding practice platform
+* EdTech integration
+
+---
+
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+
+```
+git clone https://github.com/your-username/intelliview.git
+cd intelliview
+```
+
+---
+
+### 2. Backend Setup
+
+```
+cd server
+npm install
+```
+
+Create `.env` file:
+
+```
+MONGO_URI=your_mongo_uri
+JWT_SECRET=your_secret
+OPENAI_API_KEY=your_api_key
+```
+
+Run server:
+
+```
+npm run dev
+```
+
+---
+
+### 3. Frontend Setup
+
+```
+cd client
+npm install
+npm run dev
+```
+
+---
+
+## 🏆 Future Scope
+
+* Voice-based interviews
+* Video interaction
+* Resume-based AI
+* Advanced analytics dashboard
+
+---
+
+## 📌 Summary
+
+> IntelliView is a full-stack AI-powered interview platform that simulates real technical interviews using AI, coding environments, and automated evaluation systems.
+
+---
+
+## 👨‍💻 Author
+
+**Utkarsh**
+CSE Student | MERN Developer | AI Enthusiast
+
+---
+
+## ⭐ Contribute
+
+Feel free to fork, contribute, and improve this project!
+
+---
+
+## 📄 License
+
+This project is open-source and available under the MIT License.

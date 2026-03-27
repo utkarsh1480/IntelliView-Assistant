@@ -1,0 +1,17 @@
+packages:
+  "@monaco-editor/react": "Code editor for technical interviews"
+  "framer-motion": "Page transitions, smooth entry animations, and chat bubble reveals"
+  "react-markdown": "Rendering markdown content in AI interviewer messages"
+  "date-fns": "Human-readable date formatting for dashboard"
+  "clsx": "Utility for constructing class names conditionally"
+  "tailwind-merge": "Utility for merging tailwind classes without conflicts"
+
+images:
+  - path: "artifacts/intelliview/public/images/hero-bg.png"
+    description: "Deep dark navy blue abstract geometric background with subtle glowing electric blue lines and nodes, tech and coding aesthetic, clean and premium"
+    aspect_ratio: "16:9"
+
+notes:
+  - Expecting auth token to be stored in localStorage as `intelliview_token`
+  - SSE streaming for chat uses fetch with ReadableStream to pass auth headers
+  - Monaco editor handles the code execution view
